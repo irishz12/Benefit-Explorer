@@ -13,10 +13,6 @@ extracts evidence from PDF brochures, combines dense and lexical retrieval,
 reranks the strongest passages, generates a grounded response, and verifies
 inline citations before displaying the answer and sources.
 
-This repository is a portfolio and research project. It is not financial,
-insurance, or legal advice. Product terms must always be verified against the
-latest official policy documents.
-
 ## UI preview
 
 ### 1. Fresh landing page
